@@ -1,0 +1,12 @@
+{
+  "name": "דיווה דלוקס - קוסמטיקה והסרת שיער",
+  "short_name": "דיווה דלוקס",
+  "description": "סטודיו בוטיק לקוסמטיקה והסרת שיער בלייזר",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F2EA",
+  "theme_color": "#1A1414",
+  "icons": []
+}
